@@ -21,26 +21,31 @@ Browse to Spotify's Dashboard by clicking your user in the top right menu toggle
 </li>
 <li>
 In the dashboard click on your application > click on the settings button and you should get to a screen like this:
-<img width="719" alt="Spotify's dashboard view" src="https://github.com/SmartMusicOrg/SmartMusic/assets/126776819/37545e33-6ede-42e3-8b78-fd52a3de3ed6">
+<img width="719" alt="Spotify's dashboard view" src="https://github.com/SmartMusicOrg/SmartMusic/assets/126776819/37545e33-6ede-42e3-8b78-fd52a3de3ed6"/>
 </li>
 <li>
 Scroll down and click the edit button.
 </li>
 <li>
-In the "Redirect URI" section enter `com.example.<your-application-name>://callback
+In the "Redirect URI" section enter `com.example.<your-application-name>://callback`
 </li>
 <li>
 In the "Which API/SDKs are you planning to use?"  section mark the 'web API' and 'Android' options.
 </li>
 <li>
-In the "Android packages" section you need to enter your package and a suitable sha256 code.<br>
-Enter com.example.<your-application-name> to package name field.
+In the "Android packages" section enter your package and a suitable sha256 code.<br>
+Enter com.example.<your-application-name> to package name field.<be>
+For generating sha256 code for your project open the Android studio > gradle tab (on the right side) and click the Execute Gradle Task button:<br>
+<img width="520" alt="gradle show" src="https://github.com/SmartMusicOrg/SmartMusic/assets/126776819/7027030f-740f-4029-ba42-e9b9e07f44a5"/><br>
+In the gradle windows that opened put signing Report:<br>
+<img width="548" alt="image" src="https://github.com/SmartMusicOrg/SmartMusic/assets/126776819/a430f197-858b-4509-9be6-d42a3dab5dbe">
 </li>
-<li></li>
 </ol>
 </p>
 
 <p>
 to be continued
 </p>
+
+
 
