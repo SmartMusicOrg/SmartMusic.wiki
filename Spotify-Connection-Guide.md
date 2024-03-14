@@ -1,0 +1,1 @@
+### The guide matches specific Android and gradle versions and may differ in the exactly action needed to do
