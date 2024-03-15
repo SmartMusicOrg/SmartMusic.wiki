@@ -49,7 +49,7 @@
     </li>
     <li>
       In the "Android packages" section enter your package and a suitable sha256 code.<br>
-      Enter com.example.<your-application-name> to package name field.<br>
+      Enter `com.example.<your-application-name>` to package name field.<br>
       For generating sha256 code for your project open the Android studio > gradle tab (on the right side) and click the Execute Gradle Task 
       button:<br>
       <img width="520" alt="gradle show" src="https://github.com/SmartMusicOrg/SmartMusic/assets/126776819/7027030f-740f-4029-ba42-e9b9e07f44a5"/> 
@@ -63,9 +63,46 @@
 ## Adding Spotify App Remote Library
 <p>
   In this section, you can find detailed instructions on how to start using the App-Remote library.<br>
-  The guide is suitable for certain versions of the project (Android Studio Iguana | 2023.2.1, AGP(gradle) 8.3.0), but it also gives a general idea of 
-  the usage for any versions as well.
+  The guide is suitable for certain project versions (Android Studio Iguana | 2023.2.1, AGP(gradle) 8.3.0), but it also gives a general idea of 
+  the usage for any version.
 </p>
+<p>
+  The usage of the app-remote is explained in 
+  <a href="https://developer.spotify.com/documentation/android/tutorials/getting-started#connect-to-app-remote">Spotify's guide</a>, 
+  but there are several parts that do not match the newer Android Studio and Gradle versions.
+</p>
+
+### Add the App Remote SDK
+
+<p>
+  The idea is to add an AAR (Android Archive) file, so if you use an older or newer version - the goal is the same.<br>
+  Here we are concentrating on the project version.
+</p>
+
+<p>
+  <ol>
+    <li>
+      Download the least 
+      <a href="https://github.com/spotify/android-sdk/releases">Spotify's Android SDK</a>.
+    </li>
+    <li>
+      In Android Studio open the project tab -> project view.<br>
+      <img width="424" alt="project view" src="https://github.com/SmartMusicOrg/SmartMusic/assets/126776819/8fadc6f3-95ed-432a-9a68-8ed398fd781b"/>
+    </li>
+    <li>
+      Press right-click on the Project's folder (first folder in the view) -> new -> directory, and name it libs.
+    </li>
+    <li>
+      Copy and paste the arr libraries into that folder as shown in the image.
+    </li>
+    <li>
+      **This part differs for different versions and includes the fetching of the AAR file into Android Studio.** <br>
+      in the main navigation of Android Studio click file and choose Project Structure (or press alt+shift+s):<br>
+      <img width="380" alt="Project structure" src="https://github.com/SmartMusicOrg/SmartMusic/assets/126776819/6bb6ff9e-bc1c-4959-b2d1-8ab016a22ab5">
+    </li>
+  </ol>
+</p>
+
 
 <p>
 to be continued
