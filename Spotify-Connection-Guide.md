@@ -67,7 +67,7 @@
   the usage for any version.
 </p>
 <p>
-  The usage of the app-remote is explained in 
+  The usage of the App-Remote is explained in 
   <a href="https://developer.spotify.com/documentation/android/tutorials/getting-started#connect-to-app-remote">Spotify's guide</a>, 
   but there are several parts that do not match the newer Android Studio and Gradle versions.
 </p>
@@ -97,8 +97,21 @@
     </li>
     <li>
       **This part differs for different versions and includes the fetching of the AAR file into Android Studio.** <br>
-      in the main navigation of Android Studio click file and choose Project Structure (or press alt+shift+s):<br>
+      in the main navigation of Android Studio click file and choose Project Structure (or press ctrl+alt+shift+s):<br>
       <img width="380" alt="Project structure" src="https://github.com/SmartMusicOrg/SmartMusic/assets/126776819/6bb6ff9e-bc1c-4959-b2d1-8ab016a22ab5">
+    </li>
+    <li>
+      In the dialog box, choose "Dependencies" in the left navigation, and press the '+' button -> JAR/AAR Dependency.<br>
+      <img width="721" alt="dependency adding" src="https://github.com/SmartMusicOrg/SmartMusic/assets/126776819/b1ef7f72-8a26-43ea-b0ef-3da8ab425699"> 
+      <br>
+      Add the directory or the file itself to the path and in the second step choose implementation.
+    </li>
+    <li>
+      in the build.gradle.kts(:app) file, you should see the implementation added to the dependencies object.<br>
+      Add the following code to the implementation list (or see <a href="https://search.maven.org/search?q=gson">Maven center</a> for other versions):
+      
+      implementation("com.google.code.gson:gson:2.10.1")
+
     </li>
   </ol>
 </p>
