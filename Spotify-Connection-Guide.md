@@ -98,11 +98,11 @@
     <li>
       **This part differs for different versions and includes the fetching of the AAR file into Android Studio.** <br>
       in the main navigation of Android Studio click file and choose Project Structure (or press ctrl+alt+shift+s):<br>
-      <img width="380" alt="Project structure" src="https://github.com/SmartMusicOrg/SmartMusic/assets/126776819/6bb6ff9e-bc1c-4959-b2d1-8ab016a22ab5">
+      <img width="380" alt="Project structure" src="https://github.com/SmartMusicOrg/SmartMusic/assets/126776819/6bb6ff9e-bc1c-4959-b2d1-8ab016a22ab5"/>
     </li>
     <li>
       In the dialog box, choose "Dependencies" in the left navigation, and press the '+' button -> JAR/AAR Dependency.<br>
-      <img width="721" alt="dependency adding" src="https://github.com/SmartMusicOrg/SmartMusic/assets/126776819/b1ef7f72-8a26-43ea-b0ef-3da8ab425699"> 
+      <img width="721" alt="dependency adding" src="https://github.com/SmartMusicOrg/SmartMusic/assets/126776819/b1ef7f72-8a26-43ea-b0ef-3da8ab425699"/> 
       <br>
       Add the directory or the file itself to the path and in the second step choose implementation.
     </li>
@@ -112,14 +112,20 @@
       
       implementation("com.google.code.gson:gson:2.10.1")
 
+      The gson package helps to convert Java Objects into their JSON representation.
     </li>
+    <li> To use the auth library of spotify two variables need to be added to the defaultConfig object in app:build.gradle, as shown 
+        <a href="https://github.com/spotify/android-auth?tab=readme-ov-file#breaking-changes-in-spotify-auth-library-version-200">here</a>.<br>
+        Add the following to app:build.gradle.kts file:
+
+        manifestPlaceholders["redirectSchemeName"] = <the first part of the restricted URL you entered in spotify dashboard>
+        manifestPlaceholders["redirectHostName"] = <the second part - after the '//'>
+
+       after adding this items you can continue use the spotify as you see in Spotify's documentation.
+    </li> 
   </ol>
 </p>
 
-
-<p>
-to be continued
-</p>
 
 
 
