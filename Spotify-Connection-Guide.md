@@ -1,4 +1,4 @@
-### The guide matches specific Android and gradle versions and may differ in the exact action needed to be done.
+**_The guide matches specific Android and gradle versions and may differ in the exact action needed to be done._**
 
 <details>
   <summary>Table of Contents</summary>
